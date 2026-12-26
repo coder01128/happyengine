@@ -31,7 +31,7 @@ const CHAR_MAP: Record<string, string> = {
   '–': '-', '—': '-', '‒': '-', '―': '-', '−': '-',
   'ﬀ': 'ff', 'ﬁ': 'fi', 'ﬂ': 'fl', 'ﬃ': 'ffi', 'ﬄ': 'ffl', 'ﬅ': 'st', 'ﬆ': 'st',
 };
-const TABLE_RULE = /^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)*\|?\s*$/;
+const TABLE_RULE = /^\s*(?:\|\s*)?:?-{3,}:?\s*(?:\|\s*:?-{3,}:?\s*)*(?:\|\s*)?$/;
 const HEADING = /^ {0,3}#{1,6}[ \t]+/;
 const LINE_END_HYPHEN = /^-[ \t]*\r?\n[ \t]*(?=\p{Ll})/u;
 const LETTER = /\p{L}/u;
